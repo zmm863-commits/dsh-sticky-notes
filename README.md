@@ -31,6 +31,8 @@ Sticky notes plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepse
 
 ### Install
 
+Requires DSH `^0.3.0-rc.2` (v1.1.1 targets DSH 0.3.0-rc.2; the removed `@deepseek-ai/dsh-client-runtime` is no longer referenced).
+
 ```sh
 dsh plugin --profile web add dsh-sticky-notes
 ```
@@ -103,6 +105,8 @@ MIT
 - 🌐 **中英双语界面** — 走 DSH Client locale 服务，跟随 DSH 语言设置实时切换。
 
 ### 安装
+
+需要 DSH `^0.3.0-rc.2`（v1.1.1 适配 DSH 0.3.0-rc.2，不再引用已移除的 `@deepseek-ai/dsh-client-runtime`）。
 
 ```sh
 dsh plugin --profile web add dsh-sticky-notes
