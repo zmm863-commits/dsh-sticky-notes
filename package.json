@@ -1,7 +1,7 @@
 {
   "name": "dsh-sticky-notes",
-  "version": "1.0.3",
-  "description": "Sticky notes plugin for DeepSeek Harness — quick notes with colored labels, pin, timed reminders, and password protection. / 泡泡猫的即时便签 — 在 DSH 随时记录事情，支持彩色标签、置顶、定时提醒和密码保护。",
+  "version": "1.1.0",
+  "description": "Sticky notes plugin for DeepSeek Harness — quick notes with colored labels, pin, timed reminders, and note-level PIN protection. / 泡泡猫的即时便签 — 在 DSH 随时记录事情，支持彩色标签、置顶、定时提醒和便签密码保护。",
   "type": "module",
   "license": "MIT",
   "author": "paopaocat",
@@ -19,7 +19,8 @@
   "files": [
     "lib",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "screenshots"
   ],
   "keywords": [
     "dsh-plugin",
@@ -39,7 +40,8 @@
     "client": {
       "inject": [
         "@deepseek-ai/dsh-client-runtime",
-        "@deepseek-ai/dsh-client-ui-conversation"
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-locale"
       ],
       "platform": "web"
     }
@@ -71,14 +73,15 @@
     ],
     "compatibility": {
       "dshVersions": [
-        "0.2.0-rc.1"
+        "0.2.0-rc.1",
+        "0.2.2-rc.5"
       ]
     },
     "capability": {
       "id": "sticky-notes-panel",
       "kind": "ui",
       "invocation": "打开 DSH Web 界面，进入即时便签面板并新建一条便签",
-      "expected": "便签可创建、置顶与删除，定时提醒与密码保护开关可见并按预期生效"
+      "expected": "便签可创建、编辑、置顶与删除；定时提醒可设置并在到点后弹出提醒；三位密码在服务端校验，锁定便签在列表与解锁前都不下发内容"
     },
     "evidence": {
       "install": null,
@@ -86,5 +89,8 @@
       "hotReload": null,
       "remove": null
     }
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
   }
 }
