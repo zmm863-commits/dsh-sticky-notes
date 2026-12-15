@@ -20,7 +20,8 @@
     "lib",
     "cordis.patch.yml",
     "README.md",
-    "screenshots"
+    "screenshots",
+    "screenshots.json"
   ],
   "keywords": [
     "dsh-plugin",
