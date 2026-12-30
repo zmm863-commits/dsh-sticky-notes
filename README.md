@@ -31,7 +31,7 @@ Sticky notes plugin for [DeepSeek Harness](https://github.com/deepseek-ai/deepse
 
 ### Install
 
-Requires DSH `^0.3.0-rc.2` (v1.1.1 targets DSH 0.3.0-rc.2; the removed `@deepseek-ai/dsh-client-runtime` is no longer referenced).
+Requires DSH `^0.4.0-rc.2` (v1.1.1 targets DSH 0.4.0-rc.2; the removed `@deepseek-ai/dsh-client-runtime` is no longer referenced).
 
 ```sh
 dsh plugin --profile web add dsh-sticky-notes
@@ -106,7 +106,7 @@ MIT
 
 ### 安装
 
-需要 DSH `^0.3.0-rc.2`（v1.1.1 适配 DSH 0.3.0-rc.2，不再引用已移除的 `@deepseek-ai/dsh-client-runtime`）。
+需要 DSH `^0.4.0-rc.2`（v1.1.1 适配 DSH 0.4.0-rc.2，不再引用已移除的 `@deepseek-ai/dsh-client-runtime`）。
 
 ```sh
 dsh plugin --profile web add dsh-sticky-notes
